@@ -1,0 +1,6 @@
+{
+  "name": "DentisFlow - Clínica Dental & Historial Clínico",
+  "description": "Sistema integral de clínica dental con agendamiento de citas en línea, portal del paciente, odontograma interactivo, flujo clínico (pre-consulta, consulta, post-consulta) e historial médico digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
